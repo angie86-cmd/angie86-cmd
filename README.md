@@ -1,0 +1,121 @@
+# Angie Carolina Angarita Soto
+
+**16+ Years in Tech · Solutions Architect · Product Owner · Product Manager · AI Management · Technical Account Manager · Platform Engineering**
+
+*From Complex Systems to Profitable Products & Solutions*
+
+Berlin, Germany · [LinkedIn](https://www.linkedin.com/in/angie-angarita-soto-86cmd/)
+
+## Project Portfolio
+
+Applied AI solutions, architecture projects, business case studies and hands-on engineering implementations. Explore the projects by area of expertise; each title links directly to the original repository.
+
+[AI Solutions & Agentic AI](#ai-solutions--agentic-ai) · [AI Strategy & Product Management](#ai-strategy--product-management) · [Cloud, DevOps & Platform Engineering](#cloud-devops--platform-engineering) · [AI-Assisted Software Engineering](#ai-assisted-software-engineering) · [Software Engineering Foundations](#software-engineering-foundations)
+
+## AI Solutions & Agentic AI
+
+### [SMID Compass](https://github.com/angie86-cmd/smid-compass-migration)
+
+Addresses barriers to accessing reliable migration and identity information. Uses a multilingual multi-agent architecture on Azure AI Foundry, with privacy safeguards, automated testing and reproducible infrastructure. The nonprofit deployment is under validation.
+
+### [Immobilien Investment Agent](https://github.com/angie86-cmd/immobilien-agent)
+
+Reduces manual effort in evaluating real estate investment opportunities. Combines data validation, structured scoring, agent-based analysis and due diligence.
+
+### [Claude Agent TypeScript Demo](https://github.com/angie86-cmd/claude-agent-typescript-demo)
+
+Explores maintainable and type-safe AI agent development. Demonstrates tool integration, MCP connectors, managed agents and reusable TypeScript components through adapted Anthropic Academy exercises.
+
+### [Microsoft AI Agents](https://github.com/angie86-cmd/mslearn-ai-agents)
+
+Explores the practical implementation of AI agents on Microsoft Azure. This learning fork documents completed and adapted Microsoft Learn exercises, including Microsoft Agent Framework.
+
+### [AI Development Portfolio](https://github.com/angie86-cmd/ai-development-velptec)
+
+Explores practical approaches to natural language processing and machine learning. Includes reproducible experiments with semantic embeddings, pretrained models and voice processing.
+
+### [AI Chatbot — Intent & Context](https://github.com/angie86-cmd/ai-development-teilpruefung-1)
+
+Addresses the challenge of collecting information across multiple conversational turns. Implements intent recognition, entity extraction and context management for cinema ticket requests.
+
+### [Multi-Channel Chatbot](https://github.com/angie86-cmd/ai-development-teilpruefung-2)
+
+Avoids duplicated business logic across different communication channels. Integrates Telegram and a Flask web application for weather information and simulated appointment booking.
+
+## AI Strategy & Product Management
+
+### [AI Management — Business Case Portfolio](https://github.com/angie86-cmd/AI-Management)
+
+Addresses the challenge of translating AI opportunities into viable business investments. Combines use-case prioritization, requirements engineering, economic evaluation and enterprise AI strategy across three academic case studies based on fictional business scenarios.
+
+- **GreenWear AI:** AI-powered customer service concept for an e-commerce business, including MVP design, quality gates and projected ROI.
+- **MediCare Plus:** AI use-case prioritization and investment decision-making in a healthcare scenario.
+- **MediHealth Solutions:** Enterprise AI strategy development from the perspective of a Chief AI Officer.
+
+## Cloud, DevOps & Platform Engineering
+
+### [DevOps Foundation](https://github.com/angie86-cmd/devops-foundation-teilpruefung-1)
+
+Addresses the complexity of delivering containerized microservices reliably. Demonstrates CI/CD, automated testing, Kubernetes, Terraform and GitOps deployment concepts in a learning environment.
+
+### [Terraform Sandbox](https://github.com/angie86-cmd/terraform-sandbox-lab)
+
+Explores reproducible infrastructure provisioning and configuration. Demonstrates Terraform resources, container provisioning, modules and remote-state concepts.
+
+### [DevOps Terraform Labs](https://github.com/angie86-cmd/devops-terraform-labs)
+
+Introduces declarative infrastructure management. Demonstrates fundamental Infrastructure as Code concepts through practical Terraform exercises.
+
+### [GitHub Actions Lab](https://github.com/angie86-cmd/github-actions-lab)
+
+Explores reducing manual software build and validation tasks. Demonstrates automated workflows, testing, containerization and Kubernetes exercises.
+
+### [Docker — Containerized Web Server](https://github.com/angie86-cmd/docker-teilpruefung-1)
+
+Demonstrates consistent application packaging and execution across environments. Implements a containerized Nginx web server with a reusable Docker image.
+
+### [Docker — Multi-Service Architecture](https://github.com/angie86-cmd/docker-teilpruefung-2)
+
+Explores the orchestration of interconnected application services. Combines Nginx, a sample application service and PostgreSQL using Docker Compose.
+
+### [Docker Compose Examples](https://github.com/angie86-cmd/dockerComposeExamples)
+
+Explores repeatable multi-container application configurations. Includes exercises covering service orchestration, logging and environment-specific security concepts.
+
+## AI-Assisted Software Engineering
+
+### [AI-Assisted Software Engineering](https://github.com/angie86-cmd/ai-assisted-software-engineering)
+
+Explores how generative AI can improve engineering workflows without replacing engineering expertise. Focuses on prompt refinement, code generation, validation and reproducibility.
+
+### [Prompt Engineering — Optimization](https://github.com/angie86-cmd/velptec-prompt-engineering-teilpruefung-1)
+
+Addresses inefficient and overly broad AI prompts. Compares original and optimized instructions to explore response quality and token efficiency.
+
+### [Prompt Engineering — Design Patterns](https://github.com/angie86-cmd/velptec-prompt-engineering-teilpruefung-2)
+
+Explores how different prompting techniques address different business needs. Demonstrates structured and iterative approaches across customer support, research and market analysis.
+
+## Software Engineering Foundations
+
+Foundational development and version-control exercises.
+
+### [Web Application Project](https://github.com/angie86-cmd/WebAppProjekt)
+
+Demonstrates fundamental web application development. Includes login and CSV export exercises managed through Git and GitHub.
+
+### [Contact Management App](https://github.com/angie86-cmd/KontaktApp)
+
+Explores browser-based contact management. Demonstrates foundational HTML, CSS and JavaScript development.
+
+### [Café Website](https://github.com/angie86-cmd/CafeWebsite)
+
+Explores the digital presentation of a small business. Demonstrates basic website structure, navigation and frontend development.
+
+### [Digital Diary](https://github.com/angie86-cmd/MeinTagebuch)
+
+Introduces the concept of digitally organizing daily thoughts and activities. Serves as an introductory repository exercise.
+
+### [Git Learning](https://github.com/angie86-cmd/git-learning)
+
+Addresses fundamental software version-control practices. Documents hands-on learning with Git, GitHub and VS Code.
