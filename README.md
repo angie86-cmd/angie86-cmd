@@ -22,7 +22,7 @@ I bridge proven engineering rigor with emerging tech to build scalable solutions
 
 ​Beyond architecture and product execution, I connect engineering teams and stakeholders through technical leadership, mentoring, knowledge transfer, and structured decision making.  
 
-​I am actively looking for new opportunities and complex challenges where I can turn ambitious ideas into scalable, high impact solutions. If you are building something exciting or looking for someone to bridge architecture, product, cloud and AI, let's connect on LinkedIn!
+​I am actively looking for new opportunities and complex challenges where I can turn ambitious ideas into scalable, high impact solutions. If you are building something exciting or looking for someone to bridge architecture, product, cloud and AI, let's connect!
 
 ​Core Technical Stack: GenAI, LLMs, Multi Agent Systems, RAG, AI Automation, AI Integration,Machine Learning, Deep Learning, Neural Networks, Azure, AWS, Docker, Kubernetes, Terraform, CI/CD, Observability, Python, Java, TypeScript, C/C++, SQL, Linux.
 
