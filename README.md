@@ -66,11 +66,11 @@ Avoids duplicated business logic across different communication channels. Integr
 
 ### [AI Management — Business Case Portfolio](https://github.com/angie86-cmd/AI-Management)
 
-Addresses the challenge of translating AI opportunities into viable business investments. Combines use-case prioritization, requirements engineering, economic evaluation and enterprise AI strategy across three academic case studies based on fictional business scenarios.
+Addresses the challenge of translating AI opportunities into viable business investments and scalable enterprise AI strategies. Combines product management, requirements engineering, business case evaluation, AI governance and platform strategy across three academic case studies based on fictional business scenarios.
 
-- **GreenWear AI:** AI-powered customer service concept for an e-commerce business, including MVP design, quality gates and projected ROI.
-- **MediCare Plus:** AI use-case prioritization and investment decision-making in a healthcare scenario.
-- **MediHealth Solutions:** Enterprise AI strategy development from the perspective of a Chief AI Officer.
+- **GreenWear AI:** AI-powered customer service concept for a fictional e-commerce company, including MVP design, requirements, quality gates and projected ROI.
+- **MediCare Plus — AI Use Case Evaluation & Implementation Roadmap:** Fictional health insurance case study covering AI Use Case Canvas, Impact-Feasibility Matrix, data quality, AI readiness, business case and build-versus-buy strategy, with a six-month roadmap, SMART KPIs, ROI and quality gates.
+- **MediHealth Solutions — Enterprise AI Strategy & Transformation:** Fictional healthcare technology case study from a Chief AI Officer (CAIO) perspective, including a hub-and-spoke operating model, AI Center of Excellence, central AI/cloud platform, EU AI Act risk classification, compliance by design, MLOps/LLMOps maturity, sustainable AI operations and change management, with a 90-day transformation roadmap.
 
 ## Cloud, DevOps & Platform Engineering
 
