@@ -18,7 +18,7 @@ I bridge proven engineering rigor with emerging tech to build scalable solutions
 
 ​• SMID Compass (Multi Agent AI): Architected and deployed a multi agent AI system on Azure AI Foundry for my co-founded nonprofit organization. Built with RAG, structured outputs, and security guardrails, it provides 24/7 guidance while saving an estimated 200+ volunteer hours annually.  
 
-​• GreenWear AI Use Case: Built a customer service GenAI solution backed by financial ROI analysis, quality gates, and scaling roadmaps, achieving a projected 150% ROI.  
+​• GreenWear AI Use Case: Designed, implemented and validated a functional multilingual GenAI customer service MVP in a fictional business scenario, supported by a business case projecting 150% ROI and 600 hours of annual time savings, plus a 12-month scaling roadmap.  
 
 ​Beyond architecture and product execution, I connect engineering teams and stakeholders through technical leadership, mentoring, knowledge transfer, and structured decision making.  
 
@@ -68,7 +68,7 @@ Avoids duplicated business logic across different communication channels. Integr
 
 Addresses the challenge of translating AI opportunities into viable business investments and scalable enterprise AI strategies. Combines product management, requirements engineering, business case evaluation, AI governance and platform strategy across three academic case studies based on fictional business scenarios.
 
-- **GreenWear AI:** AI-powered customer service concept for a fictional e-commerce company, including MVP design, requirements, quality gates and projected ROI.
+- **GreenWear AI — End-to-End AI Product Management & MVP Development:** Design, implementation and validation of a functional multilingual GenAI customer service MVP for a fictional sustainable fashion retailer. Covers competitor analysis, user personas, requirements engineering, MoSCoW prioritization, AI platform evaluation, conversational design, prompt engineering, mood detection, Responsible AI, EU AI Act and GDPR requirements, functional testing, fact-checking and bias testing. Includes a business case with 150% projected ROI, 600 hours of potential annual time savings, and a 12-month pilot and scaling roadmap with LLMOps, quality gates and Go/No-Go criteria.
 - **MediCare Plus — AI Use Case Evaluation & Implementation Roadmap:** Fictional health insurance case study covering AI Use Case Canvas, Impact-Feasibility Matrix, data quality, AI readiness, business case and build-versus-buy strategy, with a six-month roadmap, SMART KPIs, ROI and quality gates.
 - **MediHealth Solutions — Enterprise AI Strategy & Transformation:** Fictional healthcare technology case study from a Chief AI Officer (CAIO) perspective, including a hub-and-spoke operating model, AI Center of Excellence, central AI/cloud platform, EU AI Act risk classification, compliance by design, MLOps/LLMOps maturity, sustainable AI operations and change management, with a 90-day transformation roadmap.
 
