@@ -6,6 +6,26 @@
 
 Berlin, Germany · [LinkedIn](https://www.linkedin.com/in/angie-angarita-soto-86cmd/)
 
+As a Solutions Architect and Technical Product Manager with Platform Engineering expertise, my unique strength lies in combining 16+ years of systems and software architecture experience across automotive, rail, and banking with product strategy and modern AI and cloud technologies. 
+
+I bridge proven engineering rigor with emerging tech to build scalable solutions that cut engineering effort, boost productivity, and drive profitability.  
+
+​Here are some examples of my archivements:
+
+​• Automotive & Generative AI: Led ADAS system /Software requirements alignment across international engineering teams and applied Generative AI workflows to improve requirement quality while cutting engineering effort by 50%.  
+
+​• Regulated & Complex Systems Architecture: Designed modular software architectures and aligned technical specifications across global teams to streamline integration, validation, and compliance.  
+
+​• SMID Compass (Multi Agent AI): Architected and deployed a multi agent AI system on Azure AI Foundry for my co-founded nonprofit organization. Built with RAG, structured outputs, and security guardrails, it provides 24/7 guidance while saving an estimated 200+ volunteer hours annually.  
+
+​• GreenWear AI Use Case: Built a customer service GenAI solution backed by financial ROI analysis, quality gates, and scaling roadmaps, achieving a projected 150% ROI.  
+
+​Beyond architecture and product execution, I connect engineering teams and stakeholders through technical leadership, mentoring, knowledge transfer, and structured decision making.  
+
+​I am actively looking for new opportunities and complex challenges where I can turn ambitious ideas into scalable, high impact solutions. If you are building something exciting or looking for someone to bridge architecture, product, cloud and AI, let's connect on LinkedIn!
+
+​Core Technical Stack: GenAI, LLMs, Multi Agent Systems, RAG, AI Automation, AI Integration,Machine Learning, Deep Learning, Neural Networks, Azure, AWS, Docker, Kubernetes, Terraform, CI/CD, Observability, Python, Java, TypeScript, C/C++, SQL, Linux.
+
 ## Project Portfolio
 
 Applied AI solutions, architecture projects, business case studies and hands-on engineering implementations. Explore the projects by area of expertise; each title links directly to the original repository.
